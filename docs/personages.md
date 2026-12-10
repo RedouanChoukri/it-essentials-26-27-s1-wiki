@@ -1,16 +1,16 @@
 # Personages
 
-De belangrijkste personages uit One piece
+De belangrijkste personages uit One Piece
 
-| Naam | Rol | Eerste verschijning |
-|---|---|---|
-| Monkey D. Luffy| Kapitein| Hoofdstuk 1 |
-| Roronoa Zoro | Zwaardvechter| Hoofdstuk 3 |
-| Nami | Navigator | Hoofstuk 8 |
-| Usopp | Sluipschutter | Hoofstuk 23 |
-| Sanji | Kok | Hoofdstuk 43 |
-| Nico Robin | Archeoloog | Hoofstuk 114 |
-| Tony Tony Chopper | Dokter | Hoofstuk 134 |
-| Franky | Scheepsbouwer | Hoofstuk 329 |
-| Brook | Muzikant | Hoofstuk 442 |
-| Jinbe | Stuurman | Hoofstuk 528 |
+| Naam | Rol | Eerste verschijning | Status |
+|---|---|---|---|
+| Monkey D. Luffy | Kapitein | Hoofdstuk 1 | Levend |
+| Roronoa Zoro | Zwaardvechter | Hoofdstuk 3 | Levend |
+| Nami | Navigator | Hoofdstuk 8 | Levend |
+| Usopp | Sluipschutter | Hoofdstuk 23 | Levend |
+| Sanji | Kok | Hoofdstuk 43 | Levend |
+| Nico Robin | Archeoloog | Hoofdstuk 114 | Levend |
+| Tony Tony Chopper | Dokter | Hoofdstuk 134 | Levend |
+| Franky | Scheepsbouwer | Hoofdstuk 329 | Levend |
+| Brook | Muzikant | Hoofdstuk 442 | Herrezen |
+| Jinbe | Stuurman | Hoofdstuk 528 | Levend |
