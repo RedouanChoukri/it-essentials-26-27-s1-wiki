@@ -2,7 +2,6 @@
 
 Belangrijke locaties uit de wereld van One Piece
 
-Vervang de voorbeelden hieronder door **minstens drie** locaties uit je eigen universum, elk met een korte beschrijving van twee tot vier zinnen.
 
 ## Marineford
 
